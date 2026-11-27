@@ -1,0 +1,40 @@
+{
+  "runs": [
+    {
+      "tool": "sample/sample-tool",
+      "at": "2026-11-23T17:55:15.598600+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "agrees",
+        "live_tools": "unproven",
+        "registry_agreement": "unproven",
+        "pricing": "disagrees",
+        "badge_claims": "agrees",
+        "link_liveness": "agrees",
+        "version_consistency": "unproven",
+        "identity": "unproven",
+        "freshness": "agrees"
+      }
+    },
+    {
+      "tool": "sample/sample-tool",
+      "at": "2026-11-23T17:55:31.830304+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "disagrees",
+        "server_card": "agrees",
+        "live_tools": "disagrees",
+        "registry_agreement": "disagrees",
+        "pricing": "disagrees",
+        "badge_claims": "agrees",
+        "link_liveness": "agrees",
+        "version_consistency": "disagrees",
+        "identity": "agrees",
+        "freshness": "agrees"
+      }
+    }
+  ],
+  "model_spend_usd_total": 0.0,
+  "credit_cap_usd": 10.0
+}

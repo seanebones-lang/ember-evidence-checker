@@ -1,0 +1,221 @@
+{
+  "runs": [
+    {
+      "tool": "agentgateway",
+      "website": "https://agentgateway.dev",
+      "at": "2026-11-24T16:35:35.310049+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "amazon-bedrock-agentcore",
+      "website": "https://aws.amazon.com/bedrock/agentcore/",
+      "at": "earlier partial run (report file on disk)",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "unproven",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "dbos",
+      "website": "https://www.dbos.dev",
+      "at": "earlier partial run (report file on disk)",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "deadbolt",
+      "website": "https://nexteleven.dev/deadbolt",
+      "at": "earlier partial run (report file on disk)",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "unproven",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "docker-mcp-gateway",
+      "website": "https://docs.docker.com/ai/mcp-catalog-and-toolkit/",
+      "at": "2026-11-24T15:23:13.629518+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "unproven",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "durable-agent-directory",
+      "website": "https://agents.nexteleven.dev",
+      "at": "2026-11-24T15:14:00.253411+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "agrees",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "e2b",
+      "website": "https://e2b.dev",
+      "at": "2026-11-24T16:36:12.481041+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "unproven",
+        "link_liveness": "disagrees"
+      }
+    },
+    {
+      "tool": "harness",
+      "website": "https://github.com/seanebones-lang/harness",
+      "at": "earlier partial run (report file on disk)",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "unproven",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "inngest",
+      "website": "https://www.inngest.com",
+      "at": "2026-11-24T16:34:32.062453+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "unproven",
+        "link_liveness": "disagrees"
+      }
+    },
+    {
+      "tool": "langfuse",
+      "website": "https://langfuse.com",
+      "at": "2026-11-24T16:36:16.841815+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "agrees",
+        "link_liveness": "disagrees"
+      }
+    },
+    {
+      "tool": "langgraph",
+      "website": "https://www.langchain.com/langgraph",
+      "at": "earlier partial run (report file on disk)",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "unproven",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "microsoft-agent-framework",
+      "website": "https://github.com/microsoft/agent-framework",
+      "at": "2026-11-24T16:35:59.786691+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "unproven",
+        "server_card": "unproven",
+        "link_liveness": "disagrees"
+      }
+    },
+    {
+      "tool": "mothership",
+      "website": "https://nexteleven.tech/product",
+      "at": "earlier partial run (report file on disk)",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "unproven",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "nemo-guardrails",
+      "website": "https://github.com/NVIDIA/NeMo-Guardrails",
+      "at": "2026-11-24T16:33:46.799503+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "unproven",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "restate",
+      "website": "https://restate.dev",
+      "at": "earlier partial run (report file on disk)",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "agrees",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "temporal",
+      "website": "https://temporal.io",
+      "at": "2026-11-24T16:35:54.038343+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "toolhive",
+      "website": "https://stacklok.com",
+      "at": "2026-11-24T15:21:41.877628+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "agrees",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "trigger-dev",
+      "website": "https://trigger.dev",
+      "at": "2026-11-24T15:22:44.817811+00:00",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "agrees",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    },
+    {
+      "tool": "witness",
+      "website": "https://github.com/seanebones-lang/witness",
+      "at": "earlier partial run (report file on disk)",
+      "model_spend_usd": 0.0,
+      "verdicts": {
+        "llms_txt": "unproven",
+        "server_card": "unproven",
+        "link_liveness": "agrees"
+      }
+    }
+  ],
+  "model_spend_usd_total": 0.0,
+  "credit_cap_usd": 10.0,
+  "corpus": "durable-agent-directory listings.json",
+  "checks": [
+    "llms_txt",
+    "server_card",
+    "link_liveness"
+  ]
+}

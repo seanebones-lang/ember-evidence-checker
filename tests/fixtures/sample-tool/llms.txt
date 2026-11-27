@@ -1,0 +1,4 @@
+# Sample Tool
+Tools: `alpha_search`, `beta_write`
+Pricing: $59/mo
+Docs: https://fixture.invalid/docs.html

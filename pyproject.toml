@@ -1,0 +1,9 @@
+[project]
+name = "ember-evidence-checker"
+version = "0.1.0"
+description = "Cheap first-pass evidence checks for agent tools (Durable Agent Directory)"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
